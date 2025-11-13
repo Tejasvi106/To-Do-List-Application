@@ -1,0 +1,2 @@
+# 📝 To-Do List Web Application
+This To-Do List web application is a simple yet effective task management tool built using HTML, CSS, and JavaScript. It allows users to add new tasks, mark them as completed, edit existing ones, and delete tasks when no longer needed. The project focuses on providing an intuitive and responsive user interface that works smoothly across devices. It also leverages browser local storage to save tasks, ensuring that users’ data remains available even after refreshing or closing the browser.
